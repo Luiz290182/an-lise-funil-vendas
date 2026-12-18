@@ -31,6 +31,11 @@ conversão e ticket médio.
 PostgreSQL, pgAdmin, Excel
 
 ## Arquivos
+## Parte 2: vendas por estado
 
+Top 5 estados por número de vendas pagas em agosto de 2021
+(`sql/top_estados_vendas.sql`).
+
+![Top 5 estados por vendas](docs/grafico_estados.png)
 - `sql/acompanhamento_vendas.sql`: consulta final
 - `dados/`: planilha com o resultado e o gráfico
